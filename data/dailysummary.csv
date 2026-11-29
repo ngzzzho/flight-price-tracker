@@ -2744,3 +2744,18 @@ log_date,trip_name,dest,days_to_depart,status,offers_any,offers_nonstop,min_pric
 2026-11-28,CNY-2027-after,CTS,70,OK,9,4,9443,KE2006>KE761,15351,HB880,4,1 offers dropped by whitelist,2026-11-28 13:12:25
 2026-11-28,CNY-2027-after,AKJ,70,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-11-28 13:12:25
 2026-11-28,CNY-2027-after,HKD,70,OK,9,0,8510,CX520>JL585,,,0,3 offers dropped by whitelist,2026-11-28 13:12:25
+2026-11-29,XMAS-2026,TYO,21,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-11-29 03:05:41
+2026-11-29,XMAS-2026,SDJ,21,OK,1,1,6873,UO890,6873,UO890,0,,2026-11-29 03:05:41
+2026-11-29,XMAS-2026,CTS,21,ERROR,0,5,,,7631,HB2886,2,ParseShapeError: Google returned an error page,2026-11-29 03:05:41
+2026-11-29,XMAS-2026,AKJ,21,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-11-29 03:05:41
+2026-11-29,XMAS-2026,HKD,21,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-11-29 03:05:41
+2026-11-29,CNY-2027-before,TYO,62,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-11-29 03:05:41
+2026-11-29,CNY-2027-before,SDJ,62,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-11-29 03:05:41
+2026-11-29,CNY-2027-before,CTS,62,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-11-29 03:05:41
+2026-11-29,CNY-2027-before,AKJ,62,ERROR,5,0,7801,JL736>JL551,,,0,ParseShapeError: Google returned an error page; 5 offers dropped by whitelist,2026-11-29 03:05:41
+2026-11-29,CNY-2027-before,HKD,62,OK,8,0,5575,NH860>NH557,,,1,2 offers dropped by whitelist,2026-11-29 03:05:41
+2026-11-29,CNY-2027-after,TYO,69,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-11-29 03:05:41
+2026-11-29,CNY-2027-after,SDJ,69,OK,2,2,7273,UO890,7273,UO890,0,,2026-11-29 03:05:41
+2026-11-29,CNY-2027-after,CTS,69,ERROR,0,4,,,15351,HB880,2,ParseShapeError: Google returned an error page,2026-11-29 03:05:41
+2026-11-29,CNY-2027-after,AKJ,69,OK,8,0,10553,CX500>JL551,,,0,3 offers dropped by whitelist,2026-11-29 03:05:41
+2026-11-29,CNY-2027-after,HKD,69,ERROR,10,0,8510,CX520>JL585,,,0,ParseShapeError: script.ds:1 not found in page; 3 offers dropped by whitelist,2026-11-29 03:05:41
