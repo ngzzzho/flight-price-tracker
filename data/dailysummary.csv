@@ -2804,3 +2804,18 @@ log_date,trip_name,dest,days_to_depart,status,offers_any,offers_nonstop,min_pric
 2026-11-30,CNY-2027-after,CTS,68,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-11-30 03:31:31
 2026-11-30,CNY-2027-after,AKJ,68,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-11-30 03:31:31
 2026-11-30,CNY-2027-after,HKD,68,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: script.ds:1 not found in page,2026-11-30 03:31:31
+2026-11-30,XMAS-2026,TYO,20,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-11-30 09:58:06
+2026-11-30,XMAS-2026,SDJ,20,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-11-30 09:58:06
+2026-11-30,XMAS-2026,CTS,20,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-11-30 09:58:06
+2026-11-30,XMAS-2026,AKJ,20,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-11-30 09:58:06
+2026-11-30,XMAS-2026,HKD,20,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-11-30 09:58:06
+2026-11-30,CNY-2027-before,TYO,61,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-11-30 09:58:06
+2026-11-30,CNY-2027-before,SDJ,61,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-11-30 09:58:06
+2026-11-30,CNY-2027-before,CTS,61,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-11-30 09:58:06
+2026-11-30,CNY-2027-before,AKJ,61,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-11-30 09:58:06
+2026-11-30,CNY-2027-before,HKD,61,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-11-30 09:58:06
+2026-11-30,CNY-2027-after,TYO,68,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-11-30 09:58:06
+2026-11-30,CNY-2027-after,SDJ,68,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-11-30 09:58:06
+2026-11-30,CNY-2027-after,CTS,68,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-11-30 09:58:06
+2026-11-30,CNY-2027-after,AKJ,68,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-11-30 09:58:06
+2026-11-30,CNY-2027-after,HKD,68,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-11-30 09:58:06
