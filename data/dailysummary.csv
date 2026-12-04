@@ -2939,3 +2939,18 @@ log_date,trip_name,dest,days_to_depart,status,offers_any,offers_nonstop,min_pric
 2026-12-04,CNY-2027-after,CTS,64,OK,7,4,12004,JL26>JL501,12519,HB880,4,1 offers dropped by whitelist,2026-12-04 02:04:06
 2026-12-04,CNY-2027-after,AKJ,64,OK,7,0,10550,CX500>JL551,,,0,4 offers dropped by whitelist,2026-12-04 02:04:06
 2026-12-04,CNY-2027-after,HKD,64,OK,11,0,7832,NH860>NH55>NH4853,,,0,4 offers dropped by whitelist,2026-12-04 02:04:06
+2026-12-04,XMAS-2026,TYO,16,OK,23,23,3397,UO628,3397,UO628,5,,2026-12-04 05:19:13
+2026-12-04,XMAS-2026,SDJ,16,OK,1,1,7282,UO890,7282,UO890,0,,2026-12-04 05:19:13
+2026-12-04,XMAS-2026,CTS,16,OK,9,5,8193,KE2012>KE761,8269,HB880,4,,2026-12-04 05:19:13
+2026-12-04,XMAS-2026,AKJ,16,ERROR,0,0,,,,,0,ParseShapeError: script.ds:1 not found in page,2026-12-04 05:19:13
+2026-12-04,XMAS-2026,HKD,16,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-04 05:19:13
+2026-12-04,CNY-2027-before,TYO,57,OK,22,22,3146,UO652,3146,UO652,4,,2026-12-04 05:19:13
+2026-12-04,CNY-2027-before,SDJ,57,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-04 05:19:13
+2026-12-04,CNY-2027-before,CTS,57,ERROR,0,4,,,7219,HB880,2,ParseShapeError: Google returned an error page,2026-12-04 05:19:13
+2026-12-04,CNY-2027-before,AKJ,57,OK,5,0,7338,JL28>JL555,,,0,4 offers dropped by whitelist,2026-12-04 05:19:13
+2026-12-04,CNY-2027-before,HKD,57,OK,7,0,5604,NH860>NH553,,,1,2 offers dropped by whitelist,2026-12-04 05:19:13
+2026-12-04,CNY-2027-after,TYO,64,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-04 05:19:13
+2026-12-04,CNY-2027-after,SDJ,64,OK,2,2,7272,UO890,7272,UO890,0,,2026-12-04 05:19:13
+2026-12-04,CNY-2027-after,CTS,64,OK,7,4,12004,JL26>JL501,12519,HB880,4,1 offers dropped by whitelist,2026-12-04 05:19:13
+2026-12-04,CNY-2027-after,AKJ,64,ERROR,8,0,10550,CX500>JL551,,,0,ParseShapeError: Google returned an error page; 3 offers dropped by whitelist,2026-12-04 05:19:13
+2026-12-04,CNY-2027-after,HKD,64,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-04 05:19:13
