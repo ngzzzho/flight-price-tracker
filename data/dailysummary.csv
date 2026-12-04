@@ -2954,3 +2954,18 @@ log_date,trip_name,dest,days_to_depart,status,offers_any,offers_nonstop,min_pric
 2026-12-04,CNY-2027-after,CTS,64,OK,7,4,12004,JL26>JL501,12519,HB880,4,1 offers dropped by whitelist,2026-12-04 05:19:13
 2026-12-04,CNY-2027-after,AKJ,64,ERROR,8,0,10550,CX500>JL551,,,0,ParseShapeError: Google returned an error page; 3 offers dropped by whitelist,2026-12-04 05:19:13
 2026-12-04,CNY-2027-after,HKD,64,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-04 05:19:13
+2026-12-04,XMAS-2026,TYO,16,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-04 11:05:34
+2026-12-04,XMAS-2026,SDJ,16,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-04 11:05:34
+2026-12-04,XMAS-2026,CTS,16,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-12-04 11:05:34
+2026-12-04,XMAS-2026,AKJ,16,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-12-04 11:05:34
+2026-12-04,XMAS-2026,HKD,16,NO_RESULT,0,0,,,,,0,,2026-12-04 11:05:34
+2026-12-04,CNY-2027-before,TYO,57,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-04 11:05:34
+2026-12-04,CNY-2027-before,SDJ,57,OK,1,1,4082,UO890,4082,UO890,0,,2026-12-04 11:05:34
+2026-12-04,CNY-2027-before,CTS,57,OK,10,4,5673,KE2012>KE769,7219,HB880,4,1 offers dropped by whitelist,2026-12-04 11:05:34
+2026-12-04,CNY-2027-before,AKJ,57,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-12-04 11:05:34
+2026-12-04,CNY-2027-before,HKD,57,OK,7,0,5604,NH860>NH553,,,1,2 offers dropped by whitelist,2026-12-04 11:05:34
+2026-12-04,CNY-2027-after,TYO,64,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-04 11:05:34
+2026-12-04,CNY-2027-after,SDJ,64,OK,2,2,7272,UO890,7272,UO890,0,,2026-12-04 11:05:34
+2026-12-04,CNY-2027-after,CTS,64,OK,8,4,11810,NH814>NH1103,12519,HB880,4,1 offers dropped by whitelist,2026-12-04 11:05:34
+2026-12-04,CNY-2027-after,AKJ,64,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-04 11:05:34
+2026-12-04,CNY-2027-after,HKD,64,OK,9,0,7780,NH860>NH557,,,0,4 offers dropped by whitelist,2026-12-04 11:05:34
