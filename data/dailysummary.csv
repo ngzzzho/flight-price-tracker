@@ -3029,3 +3029,18 @@ log_date,trip_name,dest,days_to_depart,status,offers_any,offers_nonstop,min_pric
 2026-12-07,CNY-2027-after,CTS,61,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-12-07 09:56:38
 2026-12-07,CNY-2027-after,AKJ,61,ERROR,7,0,8659,CX520>JL551,,,0,ParseShapeError: Google returned an error page; 3 offers dropped by whitelist,2026-12-07 09:56:38
 2026-12-07,CNY-2027-after,HKD,61,OK,10,0,7781,NH860>NH553,,,0,2 offers dropped by whitelist,2026-12-07 09:56:38
+2026-12-07,XMAS-2026,TYO,13,OK,23,23,3096,UO650,3096,UO650,5,,2026-12-07 15:39:31
+2026-12-07,XMAS-2026,SDJ,13,OK,1,1,7282,UO890,7282,UO890,0,,2026-12-07 15:39:31
+2026-12-07,XMAS-2026,CTS,13,ERROR,0,5,,,8269,HB880,2,ParseShapeError: Google returned an error page,2026-12-07 15:39:31
+2026-12-07,XMAS-2026,AKJ,13,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-07 15:39:31
+2026-12-07,XMAS-2026,HKD,13,NO_RESULT,0,0,,,,,0,,2026-12-07 15:39:31
+2026-12-07,CNY-2027-before,TYO,54,OK,22,22,3327,UO628,3327,UO628,4,,2026-12-07 15:39:31
+2026-12-07,CNY-2027-before,SDJ,54,OK,1,1,4432,UO890,4432,UO890,0,,2026-12-07 15:39:31
+2026-12-07,CNY-2027-before,CTS,54,OK,8,4,6223,KE2012>KE769,7219,HB880,4,1 offers dropped by whitelist,2026-12-07 15:39:31
+2026-12-07,CNY-2027-before,AKJ,54,OK,5,0,7038,JL26>JL551,,,0,5 offers dropped by whitelist,2026-12-07 15:39:31
+2026-12-07,CNY-2027-before,HKD,54,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-07 15:39:31
+2026-12-07,CNY-2027-after,TYO,61,OK,23,23,5546,UO650,5546,UO650,4,,2026-12-07 15:39:31
+2026-12-07,CNY-2027-after,SDJ,61,OK,2,2,8482,UO890,8482,UO890,0,,2026-12-07 15:39:31
+2026-12-07,CNY-2027-after,CTS,61,OK,6,4,12004,JL26>JL501,12519,HB880,4,2 offers dropped by whitelist,2026-12-07 15:39:31
+2026-12-07,CNY-2027-after,AKJ,61,OK,9,0,10040,CX500>JL551,,,0,3 offers dropped by whitelist,2026-12-07 15:39:31
+2026-12-07,CNY-2027-after,HKD,61,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-07 15:39:31
