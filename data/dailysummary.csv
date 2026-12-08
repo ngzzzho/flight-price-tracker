@@ -3059,3 +3059,18 @@ log_date,trip_name,dest,days_to_depart,status,offers_any,offers_nonstop,min_pric
 2026-12-08,CNY-2027-after,CTS,60,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-12-08 07:45:06
 2026-12-08,CNY-2027-after,AKJ,60,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-12-08 07:45:06
 2026-12-08,CNY-2027-after,HKD,60,ERROR,9,0,7781,NH860>NH555,,,0,ParseShapeError: Google returned an error page; 2 offers dropped by whitelist,2026-12-08 07:45:06
+2026-12-08,XMAS-2026,TYO,12,OK,23,23,2927,UO628,2927,UO628,5,,2026-12-08 11:55:23
+2026-12-08,XMAS-2026,SDJ,12,OK,1,1,6072,UO890,6072,UO890,0,,2026-12-08 11:55:23
+2026-12-08,XMAS-2026,CTS,12,ERROR,0,5,,,7859,HB2886,2,ParseShapeError: Google returned an error page,2026-12-08 11:55:23
+2026-12-08,XMAS-2026,AKJ,12,NO_RESULT,0,0,,,,,0,,2026-12-08 11:55:23
+2026-12-08,XMAS-2026,HKD,12,NO_RESULT,0,0,,,,,0,,2026-12-08 11:55:23
+2026-12-08,CNY-2027-before,TYO,53,OK,22,22,2567,UO622,2567,UO622,4,,2026-12-08 11:55:23
+2026-12-08,CNY-2027-before,SDJ,53,OK,1,1,4432,UO890,4432,UO890,0,,2026-12-08 11:55:23
+2026-12-08,CNY-2027-before,CTS,53,OK,7,4,6223,KE2012>KE765,7219,HB880,4,2 offers dropped by whitelist,2026-12-08 11:55:23
+2026-12-08,CNY-2027-before,AKJ,53,OK,4,0,7038,JL26>JL551,,,0,5 offers dropped by whitelist,2026-12-08 11:55:23
+2026-12-08,CNY-2027-before,HKD,53,OK,7,0,6020,NH860>NH555,,,1,2 offers dropped by whitelist,2026-12-08 11:55:23
+2026-12-08,CNY-2027-after,TYO,60,OK,23,23,5546,UO650,5546,UO650,4,,2026-12-08 11:55:23
+2026-12-08,CNY-2027-after,SDJ,60,OK,2,2,8482,UO890,8482,UO890,0,,2026-12-08 11:55:23
+2026-12-08,CNY-2027-after,CTS,60,OK,7,4,11552,NH814>NH1103,12519,HB880,4,2 offers dropped by whitelist,2026-12-08 11:55:23
+2026-12-08,CNY-2027-after,AKJ,60,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-08 11:55:23
+2026-12-08,CNY-2027-after,HKD,60,OK,9,0,7781,NH860>NH555,,,0,2 offers dropped by whitelist,2026-12-08 11:55:23
