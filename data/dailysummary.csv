@@ -3044,3 +3044,18 @@ log_date,trip_name,dest,days_to_depart,status,offers_any,offers_nonstop,min_pric
 2026-12-07,CNY-2027-after,CTS,61,OK,6,4,12004,JL26>JL501,12519,HB880,4,2 offers dropped by whitelist,2026-12-07 15:39:31
 2026-12-07,CNY-2027-after,AKJ,61,OK,9,0,10040,CX500>JL551,,,0,3 offers dropped by whitelist,2026-12-07 15:39:31
 2026-12-07,CNY-2027-after,HKD,61,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-07 15:39:31
+2026-12-08,XMAS-2026,TYO,12,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-08 07:45:06
+2026-12-08,XMAS-2026,SDJ,12,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-08 07:45:06
+2026-12-08,XMAS-2026,CTS,12,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-12-08 07:45:06
+2026-12-08,XMAS-2026,AKJ,12,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-12-08 07:45:06
+2026-12-08,XMAS-2026,HKD,12,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-12-08 07:45:06
+2026-12-08,CNY-2027-before,TYO,53,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-08 07:45:06
+2026-12-08,CNY-2027-before,SDJ,53,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-08 07:45:06
+2026-12-08,CNY-2027-before,CTS,53,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-12-08 07:45:06
+2026-12-08,CNY-2027-before,AKJ,53,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-12-08 07:45:06
+2026-12-08,CNY-2027-before,HKD,53,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-12-08 07:45:06
+2026-12-08,CNY-2027-after,TYO,60,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-08 07:45:06
+2026-12-08,CNY-2027-after,SDJ,60,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-08 07:45:06
+2026-12-08,CNY-2027-after,CTS,60,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-12-08 07:45:06
+2026-12-08,CNY-2027-after,AKJ,60,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-12-08 07:45:06
+2026-12-08,CNY-2027-after,HKD,60,ERROR,9,0,7781,NH860>NH555,,,0,ParseShapeError: Google returned an error page; 2 offers dropped by whitelist,2026-12-08 07:45:06
