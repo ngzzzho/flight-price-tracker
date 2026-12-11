@@ -3179,3 +3179,18 @@ log_date,trip_name,dest,days_to_depart,status,offers_any,offers_nonstop,min_pric
 2026-12-12,CNY-2027-after,CTS,56,OK,8,4,11317,HB880,11317,HB880,4,1 offers dropped by whitelist,2026-12-11 16:32:45
 2026-12-12,CNY-2027-after,AKJ,56,OK,8,0,9997,JL26>JL551,,,0,2 offers dropped by whitelist,2026-12-11 16:32:45
 2026-12-12,CNY-2027-after,HKD,56,OK,10,0,9365,CX500>JL585,,,0,1 offers dropped by whitelist,2026-12-11 16:32:45
+2026-12-12,XMAS-2026,TYO,8,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-11 21:00:58
+2026-12-12,XMAS-2026,SDJ,8,ERROR,0,0,,,,,0,ParseShapeError: script.ds:1 not found in page,2026-12-11 21:00:58
+2026-12-12,XMAS-2026,CTS,8,ERROR,0,4,,,6817,HB880,2,ParseShapeError: script.ds:1 not found in page,2026-12-11 21:00:58
+2026-12-12,XMAS-2026,AKJ,8,NO_RESULT,0,0,,,,,0,,2026-12-11 21:00:58
+2026-12-12,XMAS-2026,HKD,8,NO_RESULT,0,0,,,,,0,,2026-12-11 21:00:58
+2026-12-12,CNY-2027-before,TYO,49,OK,22,22,2567,UO628,2567,UO628,4,,2026-12-11 21:00:58
+2026-12-12,CNY-2027-before,SDJ,49,ERROR,0,0,,,,,0,ParseShapeError: script.ds:1 not found in page,2026-12-11 21:00:58
+2026-12-12,CNY-2027-before,CTS,49,OK,7,4,6221,KE2012>KE765,6817,HB880,4,2 offers dropped by whitelist,2026-12-11 21:00:58
+2026-12-12,CNY-2027-before,AKJ,49,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-11 21:00:58
+2026-12-12,CNY-2027-before,HKD,49,ERROR,7,0,5569,NH860>NH555,,,1,ParseShapeError: Google returned an error page; 2 offers dropped by whitelist,2026-12-11 21:00:58
+2026-12-12,CNY-2027-after,TYO,56,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-11 21:00:58
+2026-12-12,CNY-2027-after,SDJ,56,OK,2,2,7722,UO890,7722,UO890,0,,2026-12-11 21:00:58
+2026-12-12,CNY-2027-after,CTS,56,ERROR,8,0,10413,CI924>CI2130,,,2,ParseShapeError: Google returned an error page; 1 offers dropped by whitelist,2026-12-11 21:00:58
+2026-12-12,CNY-2027-after,AKJ,56,OK,8,0,9997,JL26>JL551,,,0,2 offers dropped by whitelist,2026-12-11 21:00:58
+2026-12-12,CNY-2027-after,HKD,56,ERROR,0,0,,,,,0,ParseShapeError: script.ds:1 not found in page,2026-12-11 21:00:58
