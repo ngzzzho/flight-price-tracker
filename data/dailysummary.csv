@@ -3239,3 +3239,18 @@ log_date,trip_name,dest,days_to_depart,status,offers_any,offers_nonstop,min_pric
 2026-12-13,CNY-2027-after,CTS,55,OK,7,4,10413,CI924>CI2130,11317,HB880,4,2 offers dropped by whitelist,2026-12-12 19:46:57
 2026-12-13,CNY-2027-after,AKJ,55,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-12 19:46:57
 2026-12-13,CNY-2027-after,HKD,55,OK,10,0,9016,NH860>NH99>NH745,,,0,2 offers dropped by whitelist,2026-12-12 19:46:57
+2026-12-13,XMAS-2026,TYO,7,OK,23,23,3896,UO652,3896,UO652,5,,2026-12-13 09:41:56
+2026-12-13,XMAS-2026,SDJ,7,ERROR,0,0,,,,,0,ParseShapeError: script.ds:1 not found in page,2026-12-13 09:41:56
+2026-12-13,XMAS-2026,CTS,7,ERROR,8,0,8267,HB880,,,2,ParseShapeError: script.ds:1 not found in page,2026-12-13 09:41:56
+2026-12-13,XMAS-2026,AKJ,7,NO_RESULT,0,0,,,,,0,,2026-12-13 09:41:56
+2026-12-13,XMAS-2026,HKD,7,NO_RESULT,0,0,,,,,0,,2026-12-13 09:41:56
+2026-12-13,CNY-2027-before,TYO,48,OK,22,22,2867,UO622,2867,UO622,4,,2026-12-13 09:41:56
+2026-12-13,CNY-2027-before,SDJ,48,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-13 09:41:56
+2026-12-13,CNY-2027-before,CTS,48,OK,7,4,6221,KE2012>KE765,6817,HB880,4,2 offers dropped by whitelist,2026-12-13 09:41:56
+2026-12-13,CNY-2027-before,AKJ,48,OK,5,0,7797,JL26>JL551,,,0,5 offers dropped by whitelist,2026-12-13 09:41:56
+2026-12-13,CNY-2027-before,HKD,48,ERROR,10,0,5569,NH860>NH557,,,1,ParseShapeError: Google returned an error page; 2 offers dropped by whitelist,2026-12-13 09:41:56
+2026-12-13,CNY-2027-after,TYO,55,OK,23,23,5196,UO646,5196,UO646,4,,2026-12-13 09:41:56
+2026-12-13,CNY-2027-after,SDJ,55,OK,2,2,8312,UO890,8312,UO890,0,,2026-12-13 09:41:56
+2026-12-13,CNY-2027-after,CTS,55,OK,8,4,11317,HB880,11317,HB880,4,1 offers dropped by whitelist,2026-12-13 09:41:56
+2026-12-13,CNY-2027-after,AKJ,55,OK,7,0,10039,CX500>JL551,,,0,4 offers dropped by whitelist,2026-12-13 09:41:56
+2026-12-13,CNY-2027-after,HKD,55,OK,9,0,9173,JL26>JL585,,,0,3 offers dropped by whitelist,2026-12-13 09:41:56
