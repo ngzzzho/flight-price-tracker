@@ -3329,3 +3329,18 @@ log_date,trip_name,dest,days_to_depart,status,offers_any,offers_nonstop,min_pric
 2026-12-15,CNY-2027-after,CTS,53,OK,7,4,10891,KE2012>KE769,11317,HB880,4,1 offers dropped by whitelist,2026-12-14 21:06:32
 2026-12-15,CNY-2027-after,AKJ,53,OK,7,0,10039,CX500>JL551,,,0,4 offers dropped by whitelist,2026-12-14 21:06:32
 2026-12-15,CNY-2027-after,HKD,53,OK,8,0,8471,NH860>NH559,,,0,1 offers dropped by whitelist,2026-12-14 21:06:32
+2026-12-16,XMAS-2026,TYO,4,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-15 16:03:47
+2026-12-16,XMAS-2026,SDJ,4,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-15 16:03:47
+2026-12-16,XMAS-2026,CTS,4,OK,8,5,7757,HB2886,7757,HB2886,4,,2026-12-15 16:03:47
+2026-12-16,XMAS-2026,AKJ,4,NO_RESULT,0,0,,,,,0,,2026-12-15 16:03:47
+2026-12-16,XMAS-2026,HKD,4,ERROR,0,0,,,,,0,ParseShapeError: script.ds:1 not found in page; ParseShapeError: Google returned an error page,2026-12-15 16:03:47
+2026-12-16,CNY-2027-before,TYO,45,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-15 16:03:47
+2026-12-16,CNY-2027-before,SDJ,45,OK,1,1,3632,UO890,3632,UO890,0,,2026-12-15 16:03:47
+2026-12-16,CNY-2027-before,CTS,45,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: script.ds:1 not found in page,2026-12-15 16:03:47
+2026-12-16,CNY-2027-before,AKJ,45,ERROR,5,0,7797,JL26>JL551,,,0,ParseShapeError: Google returned an error page; 4 offers dropped by whitelist,2026-12-15 16:03:47
+2026-12-16,CNY-2027-before,HKD,45,ERROR,7,0,6370,JL26>JL585,,,1,ParseShapeError: Google returned an error page; 2 offers dropped by whitelist,2026-12-15 16:03:47
+2026-12-16,CNY-2027-after,TYO,52,ERROR,0,0,,,,,0,ParseShapeError: script.ds:1 not found in page,2026-12-15 16:03:47
+2026-12-16,CNY-2027-after,SDJ,52,OK,1,1,6682,UO890,6682,UO890,0,,2026-12-15 16:03:47
+2026-12-16,CNY-2027-after,CTS,52,OK,8,4,10017,HB880,10017,HB880,4,1 offers dropped by whitelist,2026-12-15 16:03:47
+2026-12-16,CNY-2027-after,AKJ,52,ERROR,7,0,10039,CX500>JL551,,,0,ParseShapeError: Google returned an error page; 4 offers dropped by whitelist,2026-12-15 16:03:47
+2026-12-16,CNY-2027-after,HKD,52,OK,10,0,9198,CX500>JL585,,,0,1 offers dropped by whitelist,2026-12-15 16:03:47
