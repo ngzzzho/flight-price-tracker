@@ -3374,3 +3374,18 @@ log_date,trip_name,dest,days_to_depart,status,offers_any,offers_nonstop,min_pric
 2026-12-16,CNY-2027-after,CTS,52,ERROR,0,4,,,10017,HB880,2,ParseShapeError: Google returned an error page,2026-12-16 00:30:07
 2026-12-16,CNY-2027-after,AKJ,52,OK,8,0,9872,CX500>JL551,,,0,4 offers dropped by whitelist,2026-12-16 00:30:07
 2026-12-16,CNY-2027-after,HKD,52,ERROR,8,0,9198,CX500>JL585,,,0,ParseShapeError: script.ds:1 not found in page; 2 offers dropped by whitelist,2026-12-16 00:30:07
+2026-12-16,XMAS-2026,TYO,4,OK,23,23,3614,UO650,3614,UO650,5,,2026-12-16 09:53:10
+2026-12-16,XMAS-2026,SDJ,4,OK,1,1,4700,UO890,4700,UO890,0,,2026-12-16 09:53:10
+2026-12-16,XMAS-2026,CTS,4,ERROR,7,0,8957,HB2886,,,2,ParseShapeError: script.ds:1 not found in page; 1 offers dropped by whitelist,2026-12-16 09:53:10
+2026-12-16,XMAS-2026,AKJ,4,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-16 09:53:10
+2026-12-16,XMAS-2026,HKD,4,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-16 09:53:10
+2026-12-16,CNY-2027-before,TYO,45,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-16 09:53:10
+2026-12-16,CNY-2027-before,SDJ,45,OK,1,1,3300,UO890,3300,UO890,0,,2026-12-16 09:53:10
+2026-12-16,CNY-2027-before,CTS,45,ERROR,0,4,,,6307,HB880,2,ParseShapeError: script.ds:1 not found in page,2026-12-16 09:53:10
+2026-12-16,CNY-2027-before,AKJ,45,ERROR,4,0,7794,JL26>JL551,,,0,ParseShapeError: Google returned an error page; 5 offers dropped by whitelist,2026-12-16 09:53:10
+2026-12-16,CNY-2027-before,HKD,45,OK,7,0,5566,NH860>NH557,,,1,3 offers dropped by whitelist,2026-12-16 09:53:10
+2026-12-16,CNY-2027-after,TYO,52,OK,23,23,4815,UO624,4815,UO624,4,,2026-12-16 09:53:10
+2026-12-16,CNY-2027-after,SDJ,52,OK,1,1,6100,UO890,6100,UO890,0,,2026-12-16 09:53:10
+2026-12-16,CNY-2027-after,CTS,52,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page; ParseShapeError: Google returned an error page,2026-12-16 09:53:10
+2026-12-16,CNY-2027-after,AKJ,52,OK,7,0,10272,CX542>JL551,,,0,4 offers dropped by whitelist,2026-12-16 09:53:10
+2026-12-16,CNY-2027-after,HKD,52,ERROR,8,0,9796,NH860>NH553,,,0,ParseShapeError: script.ds:1 not found in page; 3 offers dropped by whitelist,2026-12-16 09:53:10
