@@ -3404,3 +3404,18 @@ log_date,trip_name,dest,days_to_depart,status,offers_any,offers_nonstop,min_pric
 2026-12-16,CNY-2027-after,CTS,52,OK,7,4,10727,KE2012>KE769,11217,HB880,4,1 offers dropped by whitelist,2026-12-16 12:32:56
 2026-12-16,CNY-2027-after,AKJ,52,OK,7,0,10272,CX542>JL551,,,0,4 offers dropped by whitelist,2026-12-16 12:32:56
 2026-12-16,CNY-2027-after,HKD,52,OK,8,0,9796,NH860>NH553,,,0,3 offers dropped by whitelist,2026-12-16 12:32:56
+2026-12-16,XMAS-2026,TYO,4,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 3",2026-12-16 15:27:59
+2026-12-16,XMAS-2026,SDJ,4,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 1",2026-12-16 15:27:59
+2026-12-16,XMAS-2026,CTS,4,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 1",2026-12-16 15:27:59
+2026-12-16,XMAS-2026,AKJ,4,NO_RESULT,0,0,,,,,0,,2026-12-16 15:27:59
+2026-12-16,XMAS-2026,HKD,4,NO_RESULT,0,0,,,,,0,,2026-12-16 15:27:59
+2026-12-16,CNY-2027-before,TYO,45,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 3",2026-12-16 15:27:59
+2026-12-16,CNY-2027-before,SDJ,45,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 1",2026-12-16 15:27:59
+2026-12-16,CNY-2027-before,CTS,45,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 1",2026-12-16 15:27:59
+2026-12-16,CNY-2027-before,AKJ,45,NO_RESULT,0,0,,,,,0,,2026-12-16 15:27:59
+2026-12-16,CNY-2027-before,HKD,45,NO_RESULT,0,0,,,,,0,,2026-12-16 15:27:59
+2026-12-16,CNY-2027-after,TYO,52,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 3",2026-12-16 15:27:59
+2026-12-16,CNY-2027-after,SDJ,52,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 1",2026-12-16 15:27:59
+2026-12-16,CNY-2027-after,CTS,52,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 1",2026-12-16 15:27:59
+2026-12-16,CNY-2027-after,AKJ,52,ERROR,0,0,,,,,0,ParseShapeError: script.ds:1 not found in page,2026-12-16 15:27:59
+2026-12-16,CNY-2027-after,HKD,52,NO_RESULT,0,0,,,,,0,,2026-12-16 15:27:59
