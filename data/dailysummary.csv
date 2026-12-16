@@ -3359,3 +3359,18 @@ log_date,trip_name,dest,days_to_depart,status,offers_any,offers_nonstop,min_pric
 2026-12-16,CNY-2027-after,CTS,52,ERROR,0,4,,,10017,HB880,2,ParseShapeError: Google returned an error page,2026-12-15 20:25:33
 2026-12-16,CNY-2027-after,AKJ,52,ERROR,8,0,9872,CX500>JL551,,,0,ParseShapeError: Google returned an error page; 4 offers dropped by whitelist,2026-12-15 20:25:33
 2026-12-16,CNY-2027-after,HKD,52,OK,8,0,9198,CX500>JL585,,,0,2 offers dropped by whitelist,2026-12-15 20:25:33
+2026-12-16,XMAS-2026,TYO,4,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-16 00:30:07
+2026-12-16,XMAS-2026,SDJ,4,OK,1,1,5082,UO890,5082,UO890,0,,2026-12-16 00:30:07
+2026-12-16,XMAS-2026,CTS,4,OK,7,5,7757,HB2886,7757,HB2886,4,1 offers dropped by whitelist,2026-12-16 00:30:07
+2026-12-16,XMAS-2026,AKJ,4,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-16 00:30:07
+2026-12-16,XMAS-2026,HKD,4,NO_RESULT,0,0,,,,,0,,2026-12-16 00:30:07
+2026-12-16,CNY-2027-before,TYO,45,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-16 00:30:07
+2026-12-16,CNY-2027-before,SDJ,45,OK,1,1,3632,UO890,3632,UO890,0,,2026-12-16 00:30:07
+2026-12-16,CNY-2027-before,CTS,45,OK,9,4,4677,KE2006>KE765,6307,HB880,4,,2026-12-16 00:30:07
+2026-12-16,CNY-2027-before,AKJ,45,ERROR,0,0,,,,,0,ParseShapeError: Google returned an error page,2026-12-16 00:30:07
+2026-12-16,CNY-2027-before,HKD,45,OK,7,0,6370,JL26>JL585,,,1,2 offers dropped by whitelist,2026-12-16 00:30:07
+2026-12-16,CNY-2027-after,TYO,52,OK,23,23,4946,UO650,4946,UO650,4,,2026-12-16 00:30:07
+2026-12-16,CNY-2027-after,SDJ,52,OK,1,1,6682,UO890,6682,UO890,0,,2026-12-16 00:30:07
+2026-12-16,CNY-2027-after,CTS,52,ERROR,0,4,,,10017,HB880,2,ParseShapeError: Google returned an error page,2026-12-16 00:30:07
+2026-12-16,CNY-2027-after,AKJ,52,OK,8,0,9872,CX500>JL551,,,0,4 offers dropped by whitelist,2026-12-16 00:30:07
+2026-12-16,CNY-2027-after,HKD,52,ERROR,8,0,9198,CX500>JL585,,,0,ParseShapeError: script.ds:1 not found in page; 2 offers dropped by whitelist,2026-12-16 00:30:07
