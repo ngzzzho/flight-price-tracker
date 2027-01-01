@@ -3729,3 +3729,13 @@ log_date,trip_name,dest,days_to_depart,status,offers_any,offers_nonstop,min_pric
 2027-01-01,CNY-2027-after,CTS,36,ERROR,9,0,7929,KE2006>KE769,,,2,ParseShapeError: Google returned an error page; 2 offers dropped by whitelist,2027-01-01 02:52:12
 2027-01-01,CNY-2027-after,AKJ,36,NO_RESULT,0,0,,,,,0,,2027-01-01 02:52:12
 2027-01-01,CNY-2027-after,HKD,36,OK,9,0,9054,NH860>NH51>NH4853,,,0,3 offers dropped by whitelist,2027-01-01 02:52:12
+2027-01-01,CNY-2027-before,TYO,29,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 3",2027-01-01 08:32:58
+2027-01-01,CNY-2027-before,SDJ,29,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 1",2027-01-01 08:32:58
+2027-01-01,CNY-2027-before,CTS,29,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 1",2027-01-01 08:32:58
+2027-01-01,CNY-2027-before,AKJ,29,NO_RESULT,0,0,,,,,0,,2027-01-01 08:32:58
+2027-01-01,CNY-2027-before,HKD,29,NO_RESULT,0,0,,,,,0,,2027-01-01 08:32:58
+2027-01-01,CNY-2027-after,TYO,36,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 3",2027-01-01 08:32:58
+2027-01-01,CNY-2027-after,SDJ,36,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 1",2027-01-01 08:32:58
+2027-01-01,CNY-2027-after,CTS,36,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 1",2027-01-01 08:32:58
+2027-01-01,CNY-2027-after,AKJ,36,OK,5,0,8739,JL26>JL551,,,0,3 offers dropped by whitelist,2027-01-01 08:32:58
+2027-01-01,CNY-2027-after,HKD,36,ERROR,0,0,,,,,0,ParseShapeError: script.ds:1 not found in page,2027-01-01 08:32:58
