@@ -3749,3 +3749,13 @@ log_date,trip_name,dest,days_to_depart,status,offers_any,offers_nonstop,min_pric
 2027-01-01,CNY-2027-after,CTS,36,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 1",2027-01-01 12:55:43
 2027-01-01,CNY-2027-after,AKJ,36,NO_RESULT,0,0,,,,,0,,2027-01-01 12:55:43
 2027-01-01,CNY-2027-after,HKD,36,NO_RESULT,0,0,,,,,0,,2027-01-01 12:55:43
+2027-01-02,CNY-2027-before,TYO,28,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 3",2027-01-02 02:44:04
+2027-01-02,CNY-2027-before,SDJ,28,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 1",2027-01-02 02:44:04
+2027-01-02,CNY-2027-before,CTS,28,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 1",2027-01-02 02:44:04
+2027-01-02,CNY-2027-before,AKJ,28,NO_RESULT,0,0,,,,,0,,2027-01-02 02:44:04
+2027-01-02,CNY-2027-before,HKD,28,NO_RESULT,0,0,,,,,0,,2027-01-02 02:44:04
+2027-01-02,CNY-2027-after,TYO,35,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 3",2027-01-02 02:44:04
+2027-01-02,CNY-2027-after,SDJ,35,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 1",2027-01-02 02:44:04
+2027-01-02,CNY-2027-after,CTS,35,NO_RESULT,0,0,,,,,0,"0 offers, expected >= 1",2027-01-02 02:44:04
+2027-01-02,CNY-2027-after,AKJ,35,NO_RESULT,0,0,,,,,0,,2027-01-02 02:44:04
+2027-01-02,CNY-2027-after,HKD,35,NO_RESULT,0,0,,,,,0,,2027-01-02 02:44:04
